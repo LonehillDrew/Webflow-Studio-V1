@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tandem Flow Studio</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="top-bar">
+    <span class="logo">Tandem Flow Studio</span>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="vault.html">Vault</a>
+    </nav>
+    <div class="spacer"></div>
+  </header>
+
+  <!-- Dashboard content -->
+  <main class="dashboard-layout">
+    <div class="dashboard-header">
+      <h1>Projects</h1>
+      <div class="dashboard-actions">
+        <button id="new-project-btn" class="btn btn-primary">+ New Project</button>
+        <button id="import-btn" class="btn btn-secondary">Import JSON</button>
+        <input type="file" id="import-input" accept=".json">
+      </div>
+    </div>
+    <div id="project-grid"></div>
+  </main>
+
+  <script src="assets/js/data-old.js"></script>
+  <script src="assets/js/data-new.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

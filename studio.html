@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio — Tandem Flow Studio</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="top-bar">
+    <span class="logo">TFS</span>
+    <nav class="nav-links">
+      <a href="index.html">Dashboard</a>
+      <a href="vault.html">Vault</a>
+    </nav>
+    <div class="spacer"></div>
+    <span id="project-name">Loading…</span>
+    <span id="save-indicator">Saved</span>
+    <div class="mode-area">
+      <button id="mode-toggle" class="btn btn-sm" title="Toggle edit / view mode">✏️ Edit</button>
+    </div>
+  </header>
+
+  <!-- Studio layout -->
+  <div class="studio-layout">
+    <!-- Left toolbar -->
+    <aside class="left-toolbar" id="drawing-tools">
+      <button data-tool="select" title="Select (V)" class="active">↖</button>
+      <div class="toolbar-divider"></div>
+      <button data-tool="rect" title="Rectangle (R)">▭</button>
+      <button data-tool="circle" title="Circle (C)">◯</button>
+      <button data-tool="diamond" title="Diamond">◇</button>
+      <button data-tool="hex" title="Hexagon">⬡</button>
+      <button data-tool="ellipse" title="Ellipse">⬭</button>
+      <button data-tool="parallelogram" title="Parallelogram">▱</button>
+      <div class="toolbar-divider"></div>
+      <button data-tool="edge" title="Connect / Edge (E)">⤻</button>
+      <button data-tool="text" title="Text (T)">T</button>
+      <button data-tool="freehand" title="Freehand / Pen (P)">✎</button>
+      <div class="toolbar-divider"></div>
+      <button id="undo-btn" title="Undo (Ctrl+Z)">↩</button>
+      <button id="redo-btn" title="Redo (Ctrl+Y)">↪</button>
+      <div class="toolbar-divider"></div>
+      <button id="zoom-in" title="Zoom in">+</button>
+      <button id="zoom-out" title="Zoom out">−</button>
+      <button id="zoom-fit" title="Fit all">⊞</button>
+      <button id="grid-toggle" title="Toggle grid">▦</button>
+      <button id="auto-layout" title="Auto layout">⊙</button>
+      <div class="toolbar-divider"></div>
+      <div class="export-dropdown">
+        <button title="Export">⤓</button>
+        <div class="export-menu">
+          <button id="export-png">Export PNG</button>
+          <button id="export-jpg">Export JPEG</button>
+          <button id="export-pdf">Export PDF</button>
+          <button id="export-json">Export JSON</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Canvas -->
+    <div id="canvas-area"></div>
+
+    <!-- Right panel -->
+    <aside id="right-panel">
+      <div class="panel-tabs">
+        <button data-panel-tab="props" class="active">Properties</button>
+        <button data-panel-tab="layers">Layers</button>
+      </div>
+      <div id="props-content" class="panel-tab-content active"></div>
+      <div id="layers-content" class="panel-tab-content"></div>
+      <div class="minimap-wrap">
+        <h4>Minimap</h4>
+        <canvas id="minimap-canvas" width="240" height="80"></canvas>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Mobile panel toggle -->
+  <button id="panel-toggle" title="Toggle panel">☰</button>
+
+  <!-- Status bar -->
+  <footer class="status-bar">
+    <span class="edit-only">Press ? for shortcuts</span>
+    <span class="spacer"></span>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/vendor/d3.min.js"></script>
+  <script src="assets/vendor/marked.min.js"></script>
+  <script src="assets/vendor/jspdf.umd.min.js"></script>
+  <script src="assets/vendor/html2canvas.min.js"></script>
+  <script src="assets/js/data-old.js"></script>
+  <script src="assets/js/data-new.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/canvas.js"></script>
+  <script src="assets/js/tools.js"></script>
+  <script src="assets/js/panels.js"></script>
+  <script src="assets/js/studio.js"></script>
+</body>
+</html>
